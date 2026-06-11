@@ -5,7 +5,7 @@ Interactive Power BI dashboard analyzing the Superstore sales dataset (9,994 rec
 to identify sales trends, regional performance, and category-wise profitability.
 
 ## Dashboard Preview
-![Main Dashboard](dashboard_main.png)
+![Main Dashboard](https://github.com/hmmsidd/Superstore-powerbi-Dashboard/blob/main/Screenshot%202026-06-11%20220250.png?raw=true)
 
 ## Drill-through View – Category Details
 ![Drill-through](dashboard_drillthrough.png)
