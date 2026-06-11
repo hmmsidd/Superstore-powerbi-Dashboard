@@ -8,7 +8,7 @@ to identify sales trends, regional performance, and category-wise profitability.
 ![Main Dashboard](https://github.com/hmmsidd/Superstore-powerbi-Dashboard/blob/main/Screenshot%202026-06-11%20220250.png?raw=true)
 
 ## Drill-through View – Category Details
-![Drill-through](dashboard_drillthrough.png)
+![Drill-through](https://github.com/hmmsidd/Superstore-powerbi-Dashboard/blob/main/Screenshot%202026-06-11%20220305.png?raw=true)
 
 ## Key Insights
 - Technology category generates the highest sales among all product categories.
